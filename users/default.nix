@@ -3,6 +3,7 @@
 {
 
   imports = [
+    ./groups.nix
     ./programmer.nix
     ./root.nix
     ./thattemperature.nix

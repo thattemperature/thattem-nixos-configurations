@@ -10,8 +10,8 @@
         name = "thattemperature";
         description = "That Temperature";
         extraGroups = lib.mkMerge [
-          (lib.mkIf (config.thattem.nixos.type == "common") [
-            config.users.groups.root.name
+          (lib.mkIf config.thattem.nixos.special.enable [
+            config.users.groups.agenix.name
           ])
           [
             config.users.groups.networkmanager.name
