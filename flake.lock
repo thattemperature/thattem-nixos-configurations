@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1792502884,
-        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     },
     "thattem-nixpkgs-overlays": {
       "locked": {
-        "lastModified": 1792426705,
-        "narHash": "sha256-g8Vem8fDetVoKcpXjnC5yoL/yzBDdq50SPMpm1qngIQ=",
+        "lastModified": 1796198785,
+        "narHash": "sha256-nnhS0a+2aqXnIuD+2WMSt9gQOfkX5I/5c7em7bN813Y=",
         "owner": "thattemperature",
         "repo": "thattem-nixpkgs-overlays",
-        "rev": "e2afdfbd0272e6424f5946a407907307ea84b7b8",
+        "rev": "8b099ef85764eebe0230f7c12f59c03a87f7506c",
         "type": "github"
       },
       "original": {
